@@ -12,4 +12,4 @@ Publish:
 3. Update the contact details or career information in index.html if needed.
 
 Note:
-This is a static website prototype. It does not require a backend or database.
+This is a static website prototype. It does not require a backend or databases.
